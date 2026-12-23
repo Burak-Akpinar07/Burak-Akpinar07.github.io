@@ -8,15 +8,20 @@
 
     <title>Bu Dönem Neler Öğrendim? | Burak</title>
 
-    <meta name="description" content="Bilgisayar Programcılığı bölümündeki ilk dönemimde öğrendiklerim.">
+    <meta name="description" content="Bilgisayar Programcılığı bölümündeki ilk dönemimde öğrendiklerim ve deneyimlerim.">
 </head>
 
 <body>
 
-    <header>
-        <h2>Burak</h2>
+    <!-- Klavye kullanıcılarının doğrudan ana içeriğe geçmesini sağlar. -->
+    <a href="#icerik">Ana içeriğe geç</a>
 
-        <nav>
+    <!-- Sayfanın üst bölümünü ve site başlığını içerir. -->
+    <header>
+        <h2>Burak Akpınar</h2>
+
+        <!-- Ana sayfalara ulaşmayı sağlayan navigasyon menüsü. -->
+        <nav aria-label="Ana menü">
             <a href="../index.html">Ana Sayfa</a>
             <a href="../hakkimda.html">Hakkımda</a>
             <a href="../blog.html">Blog</a>
@@ -24,61 +29,104 @@
         </nav>
     </header>
 
-    <main>
+    <!-- Blog yazısının ana içeriği. -->
+    <main id="icerik">
 
         <article>
 
             <h1>Bu Dönem Neler Öğrendim?</h1>
 
-            <p>Yazar: Burak</p>
-            <p>Yayın tarihi: 23 Aralık 2026</p>
-
-            <img src="../assets/img/donem.jpg" alt="Bilgisayar ve programlama çalışma ortamı">
-
-            <h2>Üniversiteye İlk Adım</h2>
+            <!-- Yazının yazarı ve yayın tarihi. -->
+            <p>Yazar: Burak Akpınar</p>
 
             <p>
-                Bilgisayar Programcılığı bölümündeki ilk dönemim benim için
-                yeni bilgiler öğrendiğim ve farklı deneyimler kazandığım
-                bir süreç oldu. Üniversiteye başladığımda bilgisayar
-                programlama hakkında bazı temel bilgilere sahiptim.
-                Ancak okulda öğrendiğim konular sayesinde bu bilgilerimi
-                geliştirme fırsatı buldum.
+                Yayın tarihi:
+                <time datetime="2026-12-23">23 Aralık 2026</time>
             </p>
 
-            <h2>Öğrendiğim Konular</h2>
+            <!-- Yazının konusunu destekleyen görsel. -->
+            <figure>
+                <img src="../assets/img/donem.jpg"
+                     alt="Bilgisayar ve programlama çalışma ortamı">
 
-            <p>
-                Bu dönem algoritma, web tasarımı ve bilgisayar donanımı
-                gibi farklı derslerle tanıştım. Özellikle algoritma
-                dersinde problemlere adım adım yaklaşmanın önemini
-                öğrendim. Web tasarımı dersinde ise HTML kullanarak
-                internet sitelerinin temel yapısını oluşturmayı
-                öğrendim.
-            </p>
+                <figcaption>Bilgisayar Programcılığı eğitimimden bir çalışma ortamı.</figcaption>
+            </figure>
 
-            <p>
-                Ayrıca bilgisayarların donanım bileşenleri hakkında
-                yeni bilgiler edindim. İşlemci, RAM, depolama birimleri
-                ve diğer parçaların bilgisayarın çalışmasındaki
-                görevlerini daha iyi anlamaya başladım.
-            </p>
+            <section>
+                <h2>Üniversiteye İlk Adım</h2>
 
-            <h2>Gelecek Hedeflerim</h2>
+                <p>
+                    Bilgisayar Programcılığı bölümündeki ilk dönemim benim için
+                    yeni bilgiler öğrendiğim ve farklı deneyimler kazandığım
+                    bir süreç oldu. Üniversiteye başladığımda bilgisayar
+                    programlama hakkında bazı temel bilgilere sahiptim.
+                    Ancak okulda öğrendiğim konular sayesinde bu bilgilerimi
+                    geliştirme fırsatı buldum.
+                </p>
 
-            <p>
-                Önümüzdeki dönemlerde programlama konusunda kendimi
-                daha fazla geliştirmek istiyorum. Özellikle yazılım
-                geliştirme, web teknolojileri ve yapay zekâ alanları
-                ilgimi çekiyor. Öğrendiğim bilgileri küçük projeler
-                yaparak uygulamayı ve zamanla daha büyük projeler
-                geliştirmeyi hedefliyorum.
-            </p>
+                <p>
+                    Üniversite hayatı bana yalnızca derslerde yeni konular
+                    öğrenmeyi değil, aynı zamanda kendi başıma araştırma
+                    yapmayı ve karşılaştığım sorunlara çözüm bulmayı da
+                    öğretti. Özellikle uygulama yaparak öğrenmenin benim
+                    için daha verimli olduğunu fark ettim.
+                </p>
+            </section>
+
+            <section>
+                <h2>Öğrendiğim Konular</h2>
+
+                <p>
+                    Bu dönem algoritma, web tasarımı ve bilgisayar donanımı
+                    gibi farklı derslerle tanıştım. Özellikle algoritma
+                    dersinde problemlere adım adım yaklaşmanın önemini
+                    öğrendim. Web tasarımı dersinde ise HTML kullanarak
+                    internet sitelerinin temel yapısını oluşturmayı
+                    öğrendim.
+                </p>
+
+                <p>
+                    Ayrıca bilgisayarların donanım bileşenleri hakkında
+                    yeni bilgiler edindim. İşlemci, RAM, depolama birimleri
+                    ve diğer parçaların bilgisayarın çalışmasındaki
+                    görevlerini daha iyi anlamaya başladım.
+                </p>
+
+                <p>
+                    HTML öğrenirken başlıklar, paragraflar, bağlantılar,
+                    görseller ve listeler gibi farklı etiketleri kullanmayı
+                    denedim. Bu bilgileri kullanarak kendi kişisel web
+                    sitemi oluşturmak da dönem boyunca yaptığım çalışmaların
+                    önemli bir parçası oldu.
+                </p>
+            </section>
+
+            <section>
+                <h2>Gelecek Hedeflerim</h2>
+
+                <p>
+                    Önümüzdeki dönemlerde programlama konusunda kendimi
+                    daha fazla geliştirmek istiyorum. Özellikle yazılım
+                    geliştirme, web teknolojileri ve yapay zekâ alanları
+                    ilgimi çekiyor. Öğrendiğim bilgileri küçük projeler
+                    yaparak uygulamayı ve zamanla daha büyük projeler
+                    geliştirmeyi hedefliyorum.
+                </p>
+
+                <p>
+                    Bu ilk dönemin bana kazandırdığı en önemli şeylerden
+                    biri, öğrenmenin sürekli devam eden bir süreç olduğunu
+                    anlamak oldu. Gelecekte daha fazla proje geliştirerek
+                    hem teorik bilgilerimi hem de pratik becerilerimi
+                    ilerletmek istiyorum.
+                </p>
+            </section>
 
         </article>
 
     </main>
 
+    <!-- Sitenin alt kısmında yer alan telif bilgisi. -->
     <footer>
         <p>© 2026 Burak - Kişisel Web Sitem</p>
     </footer>
