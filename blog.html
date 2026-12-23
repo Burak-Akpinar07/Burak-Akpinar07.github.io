@@ -6,33 +6,42 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Blog | Burak</title>
+    <title>Blog Yazılarım | Burak</title>
 
     <meta name="description" content="Burak'ın teknoloji, eğitim ve günlük yaşam hakkındaki blog yazıları.">
 </head>
 
 <body>
 
+    <!-- Klavye kullanıcılarının doğrudan ana içeriğe geçmesini sağlar. -->
+    <a href="#icerik">Ana içeriğe geç</a>
+
+    <!-- Sayfanın üst bölümünü ve site başlığını içerir. -->
     <header>
         <h2>Burak Akpınar</h2>
 
-        <nav>
+        <!-- Ana sayfalar arasında gezinmeyi sağlayan menü. -->
+        <nav aria-label="Ana menü">
             <a href="index.html">Ana Sayfa</a>
             <a href="hakkimda.html">Hakkımda</a>
-            <a href="blog.html">Blog</a>
+            <a href="blog.html" aria-current="page">Blog</a>
             <a href="iletisim.html">İletişim</a>
         </nav>
     </header>
 
-    <main>
+    <!-- Blog yazılarının listelendiği ana içerik. -->
+    <main id="icerik">
 
-        <h1>Blog Yazılarım</h1>
+        <section>
+            <h1>Blog Yazılarım</h1>
 
-        <p>
-            Burada öğrendiklerimi, ilgi alanlarımı
-            ve düşüncelerimi paylaşıyorum.
-        </p>
+            <p>
+                Burada öğrendiklerimi, ilgi alanlarımı
+                ve düşüncelerimi paylaşıyorum.
+            </p>
+        </section>
 
+        <!-- Her article ayrı bir blog yazısını tanıtır. -->
         <section>
 
             <article>
@@ -43,18 +52,18 @@
                     öğrendiğim web tasarımı konuları.
                 </p>
 
-                <a href="blog/donem.html">Yazıyı Oku</a>
+                <a href="blog/donem.html">Bu Dönem Neler Öğrendim? yazısını oku</a>
             </article>
 
             <article>
                 <h2>Teknolojiye Olan İlgim</h2>
 
                 <p>
-                    Yazılım, yapay zeka ve bilgisayar teknolojileri
+                    Yazılım, yapay zekâ ve bilgisayar teknolojileri
                     hakkındaki düşüncelerim.
                 </p>
 
-                <a href="blog/teknoloji.html">Yazıyı Oku</a>
+                <a href="blog/teknoloji.html">Teknolojiye Olan İlgim yazısını oku</a>
             </article>
 
             <article>
@@ -65,13 +74,14 @@
                     benim için anlamı.
                 </p>
 
-                <a href="blog/alanya.html">Yazıyı Oku</a>
+                <a href="blog/alanya.html">Alanya'da Yaşamak yazısını oku</a>
             </article>
 
         </section>
 
     </main>
 
+    <!-- Sitenin alt kısmında yer alan telif bilgisi. -->
     <footer>
         <p>© 2026 Burak - Kişisel Web Sitem</p>
     </footer>
