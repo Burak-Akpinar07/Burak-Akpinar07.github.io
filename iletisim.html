@@ -8,23 +8,29 @@
 
     <title>İletişim | Burak</title>
 
-    <meta name="description" content="İletişim kurmak için iletişim sayfası.">
+    <meta name="description" content="Burak ile iletişim kurmak için iletişim bilgileri ve demo formu.">
 </head>
 
 <body>
 
+    <!-- Klavye kullanıcılarının doğrudan ana içeriğe geçmesini sağlar. -->
+    <a href="#icerik">Ana içeriğe geç</a>
+
+    <!-- Sayfanın üst bölümünü ve site başlığını içerir. -->
     <header>
         <h2>Burak Akpınar</h2>
 
-        <nav>
+        <!-- Ana sayfalar arasında gezinmeyi sağlayan menü. -->
+        <nav aria-label="Ana menü">
             <a href="index.html">Ana Sayfa</a>
             <a href="hakkimda.html">Hakkımda</a>
             <a href="blog.html">Blog</a>
-            <a href="iletisim.html">İletişim</a>
+            <a href="iletisim.html" aria-current="page">İletişim</a>
         </nav>
     </header>
 
-    <main>
+    <!-- İletişim sayfasının ana içeriği. -->
+    <main id="icerik">
 
         <section>
             <h1>İletişim</h1>
@@ -36,14 +42,21 @@
             </p>
         </section>
 
+        <!-- Kullanıcıların bana ulaşabileceği bilgiler. -->
         <section>
             <h2>İletişim Bilgilerim</h2>
 
-            <p>E-posta: akpinarburak599@gmail.com</p>
+            <p>
+                E-posta:
+                <a href="mailto:akpinarburak599@gmail.com">
+                    akpinarburak599@gmail.com
+                </a>
+            </p>
 
             <p>Şehir: Alanya, Antalya</p>
         </section>
 
+        <!-- Bu form yalnızca HTML doğrulamasını göstermek amacıyla hazırlanmıştır. -->
         <section>
             <h2>İletişim Formu</h2>
 
@@ -53,15 +66,15 @@
                 veya saklanmaz.
             </p>
 
-            <form action="#" method="post">
+            <form onsubmit="alert('Bu form demo amaçlıdır. Bilgileriniz gönderilmemiştir.'); return false;">
 
                 <label for="ad">Ad Soyad:</label>
-                <input type="text" id="ad" name="ad" required>
+                <input type="text" id="ad" name="ad" autocomplete="name" required>
 
                 <br><br>
 
                 <label for="email">E-posta:</label>
-                <input type="email" id="email" name="email" required>
+                <input type="email" id="email" name="email" autocomplete="email" required>
 
                 <br><br>
 
@@ -75,6 +88,7 @@
 
                 <br><br>
 
+                <!-- Gizlilik notunun okunduğunu belirtmek için onay kutusu. -->
                 <input type="checkbox" id="kvkk" name="kvkk" required>
 
                 <label for="kvkk">
@@ -90,6 +104,7 @@
             </form>
         </section>
 
+        <!-- Formun veri toplamadığını açıklayan gizlilik bölümü. -->
         <section id="gizlilik-notu">
 
             <h2>Gizlilik Notu</h2>
@@ -118,6 +133,7 @@
 
     </main>
 
+    <!-- Sitenin alt kısmında yer alan telif bilgisi. -->
     <footer>
         <p>© 2026 Burak - Kişisel Web Sitem</p>
     </footer>
