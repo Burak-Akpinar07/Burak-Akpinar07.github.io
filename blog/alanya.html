@@ -13,10 +13,15 @@
 
 <body>
 
-    <header>
-        <h2>Burak</h2>
+    <!-- Klavye kullanıcılarının doğrudan ana içeriğe geçmesini sağlar. -->
+    <a href="#icerik">Ana içeriğe geç</a>
 
-        <nav>
+    <!-- Sayfanın üst bölümünü ve site başlığını içerir. -->
+    <header>
+        <h2>Burak Akpınar</h2>
+
+        <!-- Ana sayfalara ulaşmayı sağlayan navigasyon menüsü. -->
+        <nav aria-label="Ana menü">
             <a href="../index.html">Ana Sayfa</a>
             <a href="../hakkimda.html">Hakkımda</a>
             <a href="../blog.html">Blog</a>
@@ -24,57 +29,100 @@
         </nav>
     </header>
 
-    <main>
+    <!-- Blog yazısının ana içeriği. -->
+    <main id="icerik">
 
         <article>
 
             <h1>Alanya'da Yaşamak</h1>
 
-            <p>Yazar: Burak</p>
-            <p>Yayın tarihi: 23 Aralık 2026</p>
-
-            <img src="../assets/img/alanya.jpg" alt="Alanya sahilinin ve denizin manzarası">
-
-            <h2>Alanya'nın Güzellikleri</h2>
+            <!-- Yazının yazarı ve yayın tarihi. -->
+            <p>Yazar: Burak Akpınar</p>
 
             <p>
-                Alanya, Antalya'nın en bilinen ilçelerinden biridir.
-                Deniz, sahil ve doğal güzellikleriyle dikkat çeken
-                bu şehirde yaşamak farklı deneyimler sunuyor.
-                Özellikle deniz manzarası ve sahil boyunca uzanan
-                yürüyüş alanları şehrin güzel yanlarından bazılarıdır.
+                Yayın tarihi:
+                <time datetime="2026-12-23">23 Aralık 2026</time>
             </p>
 
-            <h2>Günlük Yaşam</h2>
+            <!-- Yazının konusunu destekleyen görsel. -->
+            <figure>
+                <img src="../assets/img/alanya.jpg"
+                     alt="Alanya sahilinin ve denizin manzarası">
 
-            <p>
-                Alanya'da günlük yaşam mevsimlere göre değişiklik
-                gösterebiliyor. Yaz aylarında şehir oldukça hareketli
-                olurken kış aylarında daha sakin bir ortam oluşuyor.
-                Bu farklılıklar şehrin günlük hayatını da etkiliyor.
-            </p>
+                <figcaption>Alanya'nın sahilinden bir manzara.</figcaption>
+            </figure>
 
-            <p>
-                Şehirde vakit geçirmek için sahil yürüyüşleri yapmak,
-                arkadaşlarla buluşmak veya yeni yerler keşfetmek
-                mümkün. Ayrıca doğal güzellikleri sayesinde açık
-                havada zaman geçirmek için birçok fırsat bulunuyor.
-            </p>
+            <section>
+                <h2>Alanya'nın Güzellikleri</h2>
 
-            <h2>Benim İçin Alanya</h2>
+                <p>
+                    Alanya, Antalya'nın en bilinen ilçelerinden biridir.
+                    Deniz, sahil ve doğal güzellikleriyle dikkat çeken
+                    bu şehirde yaşamak farklı deneyimler sunuyor.
+                    Özellikle deniz manzarası ve sahil boyunca uzanan
+                    yürüyüş alanları şehrin güzel yanlarından bazılarıdır.
+                </p>
 
-            <p>
-                Alanya benim için yalnızca yaşadığım bir şehir değil,
-                aynı zamanda birçok farklı deneyim kazandığım bir yer.
-                Özellikle deniz ve doğayla iç içe olması hoşuma gidiyor.
-                Gelecekte farklı şehirleri ve ülkeleri de keşfetmek
-                istesem de Alanya'nın benim için ayrı bir yeri olacak.
-            </p>
+                <p>
+                    Alanya'nın dikkatimi çeken özelliklerinden biri,
+                    deniz ve dağ manzarasının aynı şehirde bir arada
+                    bulunmasıdır. Tarihi yapıları, plajları ve doğal
+                    alanları sayesinde şehirde keşfedilecek birçok
+                    farklı yer bulunuyor.
+                </p>
+            </section>
+
+            <section>
+                <h2>Günlük Yaşam</h2>
+
+                <p>
+                    Alanya'da günlük yaşam mevsimlere göre değişiklik
+                    gösterebiliyor. Yaz aylarında şehir oldukça hareketli
+                    olurken kış aylarında daha sakin bir ortam oluşuyor.
+                    Bu farklılıklar şehrin günlük hayatını da etkiliyor.
+                </p>
+
+                <p>
+                    Şehirde vakit geçirmek için sahil yürüyüşleri yapmak,
+                    arkadaşlarla buluşmak veya yeni yerler keşfetmek
+                    mümkün. Ayrıca doğal güzellikleri sayesinde açık
+                    havada zaman geçirmek için birçok fırsat bulunuyor.
+                </p>
+
+                <p>
+                    Alanya'da turizmin etkisi günlük yaşamda da
+                    hissediliyor. Farklı şehirlerden ve ülkelerden
+                    insanların şehri ziyaret etmesi, buraya farklı
+                    bir atmosfer kazandırıyor. Özellikle yaz döneminde
+                    bu hareketlilik daha belirgin hâle geliyor.
+                </p>
+            </section>
+
+            <section>
+                <h2>Benim İçin Alanya</h2>
+
+                <p>
+                    Alanya benim için yalnızca yaşadığım bir şehir değil,
+                    aynı zamanda birçok farklı deneyim kazandığım bir yer.
+                    Özellikle deniz ve doğayla iç içe olması hoşuma gidiyor.
+                    Gelecekte farklı şehirleri ve ülkeleri de keşfetmek
+                    istesem de Alanya'nın benim için ayrı bir yeri olacak.
+                </p>
+
+                <p>
+                    Bence bir şehri güzel yapan yalnızca binaları
+                    veya turistik yerleri değildir. Günlük hayatı,
+                    insanları ve kişisel anılarımız da o şehri özel
+                    hâle getirir. Alanya da benim için bu özellikleri
+                    taşıyan bir şehir.
+                </p>
+            </section>
 
         </article>
 
     </main>
 
+    <!-- Sitenin alt kısmında yer alan telif bilgisi. -->
     <footer>
         <p>© 2026 Burak - Kişisel Web Sitem</p>
     </footer>
