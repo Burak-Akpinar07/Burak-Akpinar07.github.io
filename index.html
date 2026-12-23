@@ -8,15 +8,20 @@
 
     <title>Burak | Kişisel Web Sitem</title>
 
-    <meta name="description" content="Burağınn kişisel web sitesi ve blog sayfası.">
+    <meta name="description" content="Burak'ın kişisel web sitesi, ilgi alanları ve blog yazıları.">
 </head>
 
 <body>
 
+    <!-- Klavye kullanıcılarının doğrudan ana içeriğe geçmesini sağlar. -->
+    <a href="#icerik">Ana içeriğe geç</a>
+
+    <!-- Sayfanın üst bölümünü ve site başlığını içerir. -->
     <header>
         <h2>Burak Akpınar</h2>
 
-        <nav>
+        <!-- Kullanıcıların diğer sayfalara ulaşmasını sağlayan menü. -->
+        <nav aria-label="Ana menü">
             <a href="index.html">Ana Sayfa</a>
             <a href="hakkimda.html">Hakkımda</a>
             <a href="blog.html">Blog</a>
@@ -24,7 +29,8 @@
         </nav>
     </header>
 
-    <main>
+    <!-- Ana sayfa içeriğinin bulunduğu bölüm. -->
+    <main id="icerik">
 
         <section>
             <h1>Merhaba, ben Burak!</h1>
@@ -43,31 +49,33 @@
             <a href="blog.html">Blog Yazılarım</a>
         </section>
 
+        <!-- Ana sayfada son eklenen blog yazılarını gösterir. -->
         <section>
             <h2>Son Blog Yazılarım</h2>
 
             <article>
                 <h3>Bu Dönem Neler Öğrendim?</h3>
                 <p>Web tasarımı dersinde edindiğim deneyimler.</p>
-                <a href="blog/donem.html">Devamını Oku</a>
+                <a href="blog/donem.html">Devamını Oku: Bu Dönem Neler Öğrendim?</a>
             </article>
 
             <article>
                 <h3>Teknolojiye Olan İlgim</h3>
                 <p>Yazılım ve teknoloji hakkındaki düşüncelerim.</p>
-                <a href="blog/teknoloji.html">Devamını Oku</a>
+                <a href="blog/teknoloji.html">Devamını Oku: Teknolojiye Olan İlgim</a>
             </article>
 
             <article>
                 <h3>Alanya'da Yaşamak</h3>
                 <p>Yaşadığım şehir ve günlük hayatım.</p>
-                <a href="blog/alanya.html">Devamını Oku</a>
+                <a href="blog/alanya.html">Devamını Oku: Alanya'da Yaşamak</a>
             </article>
 
         </section>
 
     </main>
 
+    <!-- Sitenin alt kısmında yer alan telif bilgisi. -->
     <footer>
         <p>© 2026 Burak - Kişisel Web Sitem</p>
     </footer>
