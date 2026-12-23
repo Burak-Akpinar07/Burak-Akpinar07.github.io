@@ -8,23 +8,29 @@
 
     <title>Hakkımda | Burak</title>
 
-    <meta name="description" content="Burak hakkında bilgiler, eğitimi ve ilgi alanları.">
+    <meta name="description" content="Burak hakkında bilgiler, eğitimi, ilgi alanları ve gelecek hedefleri.">
 </head>
 
 <body>
 
+    <!-- Klavye kullanıcılarının doğrudan ana içeriğe geçmesini sağlar. -->
+    <a href="#icerik">Ana içeriğe geç</a>
+
+    <!-- Sayfanın üst bölümünü ve site başlığını içerir. -->
     <header>
         <h2>Burak Akpınar</h2>
 
-        <nav>
+        <!-- Ana sayfalar arasında gezinmeyi sağlayan menü. -->
+        <nav aria-label="Ana menü">
             <a href="index.html">Ana Sayfa</a>
-            <a href="hakkimda.html">Hakkımda</a>
+            <a href="hakkimda.html" aria-current="page">Hakkımda</a>
             <a href="blog.html">Blog</a>
             <a href="iletisim.html">İletişim</a>
         </nav>
     </header>
 
-    <main>
+    <!-- Hakkımda sayfasının ana içeriği. -->
+    <main id="icerik">
 
         <section>
             <h1>Hakkımda</h1>
@@ -35,6 +41,7 @@
             </p>
         </section>
 
+        <!-- Eğitim bilgilerini açıklayan bölüm. -->
         <section>
             <h2>Eğitim</h2>
 
@@ -49,18 +56,20 @@
             </p>
         </section>
 
+        <!-- Kişisel ilgi alanlarını listeleyen bölüm. -->
         <section>
             <h2>İlgi Alanlarım</h2>
 
             <ul>
                 <li>Yazılım ve programlama</li>
-                <li>Daytrading</li>
-                <li>Maraton Koşmak</li>
+                <li>Day trading</li>
+                <li>Maraton koşmak</li>
                 <li>Yabancı diller</li>
                 <li>Müzik</li>
             </ul>
         </section>
 
+        <!-- Geleceğe yönelik kişisel hedefleri açıklar. -->
         <section>
             <h2>Gelecek Hedeflerim</h2>
 
@@ -71,6 +80,7 @@
             </p>
         </section>
 
+        <!-- Öğrenilen programlama dillerini ve teknolojileri listeler. -->
         <section>
             <h2>Öğrendiğim Teknolojiler</h2>
 
@@ -84,6 +94,7 @@
 
     </main>
 
+    <!-- Sitenin alt kısmında yer alan telif bilgisi. -->
     <footer>
         <p>© 2026 Burak - Kişisel Web Sitem</p>
     </footer>
