@@ -20,25 +20,28 @@
 <body>
 
     <!-- Klavye kullanıcılarının doğrudan ana içeriğe geçmesini sağlar. -->
-    <a href="#icerik">Ana içeriğe geç</a>
+    <a href="#icerik" class="visually-hidden-focusable">Ana içeriğe geç</a>
 
-    <!-- Sayfanın üst bölümünü ve site başlığını içerir. -->
+    <!-- Bootstrap Navbar ile sayfalar arasında gezinme menüsü. -->
     <header>
-        <h2>Burak Akpınar</h2>
+        <nav class="navbar navbar-expand navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">Burak Akpınar</a>
 
-        <!-- Ana sayfalar arasında gezinmeyi sağlayan menü. -->
-        <nav aria-label="Ana menü">
-            <a href="index.html">Ana Sayfa</a>
-            <a href="hakkimda.html">Hakkımda</a>
-            <a href="blog.html">Blog</a>
-            <a href="iletisim.html" aria-current="page">İletişim</a>
+                <div class="navbar-nav">
+                    <a class="nav-link" href="index.html">Ana Sayfa</a>
+                    <a class="nav-link" href="hakkimda.html">Hakkımda</a>
+                    <a class="nav-link" href="blog.html">Blog</a>
+                    <a class="nav-link active" href="iletisim.html" aria-current="page">İletişim</a>
+                </div>
+            </div>
         </nav>
     </header>
 
     <!-- İletişim sayfasının ana içeriği. -->
-    <main id="icerik">
+    <main id="icerik" class="container py-5">
 
-        <section>
+        <section class="mb-4">
             <h1>İletişim</h1>
 
             <p>
@@ -48,94 +51,114 @@
             </p>
         </section>
 
-        <!-- Kullanıcıların bana ulaşabileceği bilgiler. -->
-        <section>
-            <h2>İletişim Bilgilerim</h2>
+        <div class="row g-4">
 
-            <p>
-                E-posta:
-                <a href="mailto:akpinarburak599@gmail.com">
-                    akpinarburak599@gmail.com
-                </a>
-            </p>
+            <!-- Kullanıcıların bana ulaşabileceği bilgiler. -->
+            <div class="col-md-5">
+                <section class="card h-100">
+                    <div class="card-body">
+                        <h2 class="card-title">İletişim Bilgilerim</h2>
 
-            <p>Şehir: Alanya, Antalya</p>
-        </section>
+                        <p>
+                            E-posta:
+                            <a href="mailto:akpinarburak599@gmail.com">
+                                akpinarburak599@gmail.com
+                            </a>
+                        </p>
 
-        <!-- Bu form yalnızca HTML alanlarını göstermek amacıyla hazırlanmıştır. -->
-        <section>
-            <h2>İletişim Formu</h2>
+                        <p>Şehir: Alanya, Antalya</p>
+                    </div>
+                </section>
+            </div>
 
-            <p>
-                Bu form eğitim amacıyla hazırlanmış bir demodur.
-                JavaScript veya sunucu kullanılmadığı için
-                bilgiler gönderilmez ve saklanmaz.
-            </p>
+            <!-- İletişim formu. -->
+            <div class="col-md-7">
+                <section class="card">
+                    <div class="card-body">
+                        <h2 class="card-title">İletişim Formu</h2>
 
-            <form>
+                        <p>
+                            Bu form eğitim amacıyla hazırlanmış bir demodur.
+                            JavaScript veya sunucu kullanılmadığı için
+                            bilgiler gönderilmez ve saklanmaz.
+                        </p>
 
-                <label for="ad">Ad Soyad:</label>
-                <input type="text" id="ad" name="ad" autocomplete="name" required>
+                        <form>
 
-                <br><br>
+                            <div class="mb-3">
+                                <label for="ad" class="form-label">Ad Soyad:</label>
+                                <input type="text" class="form-control" id="ad" name="ad"
+                                       autocomplete="name" required>
+                            </div>
 
-                <label for="email">E-posta:</label>
-                <input type="email" id="email" name="email" autocomplete="email" required>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">E-posta:</label>
+                                <input type="email" class="form-control" id="email" name="email"
+                                       autocomplete="email" required>
+                            </div>
 
-                <br><br>
+                            <div class="mb-3">
+                                <label for="konu" class="form-label">Konu:</label>
+                                <input type="text" class="form-control" id="konu" name="konu" required>
+                            </div>
 
-                <label for="konu">Konu:</label>
-                <input type="text" id="konu" name="konu" required>
+                            <div class="mb-3">
+                                <label for="mesaj" class="form-label">Mesaj:</label>
+                                <textarea class="form-control" id="mesaj" name="mesaj"
+                                          rows="5" required></textarea>
+                            </div>
 
-                <br><br>
+                            <!-- Gizlilik notunun okunduğunu belirtmek için onay kutusu. -->
+                            <div class="form-check mb-3">
+                                <input type="checkbox" class="form-check-input"
+                                       id="kvkk" name="kvkk" required>
 
-                <label for="mesaj">Mesaj:</label>
-                <textarea id="mesaj" name="mesaj" rows="5" required></textarea>
+                                <label class="form-check-label" for="kvkk">
+                                    Gizlilik notunu okudum ve anladım.
+                                </label>
+                            </div>
 
-                <br><br>
+                            <p>
+                                <a href="#gizlilik-notu">Gizlilik Notu</a>
+                            </p>
 
-                <!-- Gizlilik notunun okunduğunu belirtmek için onay kutusu. -->
-                <input type="checkbox" id="kvkk" name="kvkk" required>
+                            <!-- Gerçek gönderim desteklenmediği için buton devre dışıdır. -->
+                            <button type="submit" class="btn btn-info" disabled>
+                                Gönderim devre dışı
+                            </button>
 
-                <label for="kvkk">
-                    Gizlilik notunu okudum ve anladım.
-                </label>
+                        </form>
+                    </div>
+                </section>
+            </div>
 
-                <a href="#gizlilik-notu">Gizlilik Notu</a>
-
-                <br><br>
-
-                <!-- Gerçek gönderim desteklenmediği için buton devre dışıdır. -->
-                <button type="submit" disabled>Gönderim devre dışı</button>
-
-            </form>
-        </section>
+        </div>
 
         <!-- Formun veri toplamadığını açıklayan gizlilik bölümü. -->
-        <section id="gizlilik-notu">
+        <section id="gizlilik-notu" class="card mt-4">
+            <div class="card-body">
+                <h2 class="card-title">Gizlilik Notu</h2>
 
-            <h2>Gizlilik Notu</h2>
+                <p>
+                    Bu web sitesi eğitim amacıyla hazırlanmıştır.
+                    İletişim formu demo amaçlıdır ve gerçek veri toplamaz.
+                </p>
 
-            <p>
-                Bu web sitesi eğitim amacıyla hazırlanmıştır.
-                İletişim formu demo amaçlıdır ve gerçek veri toplamaz.
-            </p>
+                <p>
+                    Bu sitede çerez, reklam veya ziyaretçi takip sistemi
+                    kullanılmamaktadır.
+                </p>
 
-            <p>
-                Bu sitede çerez, reklam veya ziyaretçi takip sistemi
-                kullanılmamaktadır.
-            </p>
+                <p>
+                    Paylaşılan içerikler kişisel tanıtım ve eğitim
+                    amacı taşımaktadır.
+                </p>
 
-            <p>
-                Paylaşılan içerikler kişisel tanıtım ve eğitim
-                amacı taşımaktadır.
-            </p>
-
-            <p>
-                Sitede başka kişilere ait izinsiz fotoğraf
-                veya kişisel bilgi kullanılmamaktadır.
-            </p>
-
+                <p>
+                    Sitede başka kişilere ait izinsiz fotoğraf
+                    veya kişisel bilgi kullanılmamaktadır.
+                </p>
+            </div>
         </section>
 
     </main>
