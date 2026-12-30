@@ -9,6 +9,12 @@
     <title>İletişim | Burak</title>
 
     <meta name="description" content="Burak ile iletişim kurmak için iletişim bilgileri ve demo formu.">
+
+    <!-- Bootstrap 5 tasarım dosyası -->
+    <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
+
+    <!-- Kendi tasarım dosyamız -->
+    <link rel="stylesheet" href="css/ozel.css">
 </head>
 
 <body>
@@ -56,17 +62,17 @@
             <p>Şehir: Alanya, Antalya</p>
         </section>
 
-        <!-- Bu form yalnızca HTML doğrulamasını göstermek amacıyla hazırlanmıştır. -->
+        <!-- Bu form yalnızca HTML alanlarını göstermek amacıyla hazırlanmıştır. -->
         <section>
             <h2>İletişim Formu</h2>
 
             <p>
                 Bu form eğitim amacıyla hazırlanmış bir demodur.
-                Girilen bilgiler herhangi bir sunucuya gönderilmez
-                veya saklanmaz.
+                JavaScript veya sunucu kullanılmadığı için
+                bilgiler gönderilmez ve saklanmaz.
             </p>
 
-            <form onsubmit="alert('Bu form demo amaçlıdır. Bilgileriniz gönderilmemiştir.'); return false;">
+            <form>
 
                 <label for="ad">Ad Soyad:</label>
                 <input type="text" id="ad" name="ad" autocomplete="name" required>
@@ -99,7 +105,8 @@
 
                 <br><br>
 
-                <button type="submit">Gönder</button>
+                <!-- Gerçek gönderim desteklenmediği için buton devre dışıdır. -->
+                <button type="submit" disabled>Gönderim devre dışı</button>
 
             </form>
         </section>
