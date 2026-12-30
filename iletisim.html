@@ -8,7 +8,7 @@
 
     <title>İletişim | Burak</title>
 
-    <meta name="description" content="Burak ile iletişim kurmak için sosyal medya hesapları, telefon ve e-posta bilgileri.">
+    <meta name="description" content="Burak ile iletişim kurmak için sosyal medya hesapları ve e-posta bilgileri.">
 
     <!-- Bootstrap 5 tasarım dosyası -->
     <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
@@ -22,7 +22,7 @@
     <!-- Klavye kullanıcılarının doğrudan ana içeriğe geçmesini sağlar. -->
     <a href="#icerik" class="visually-hidden-focusable">Ana içeriğe geç</a>
 
-    <!-- Bootstrap Navbar ile sayfalar arasında gezinme menüsü. -->
+    <!-- Navbar, diğer sayfalara kolayca ulaşılması için kullanılmıştır. -->
     <header>
         <nav class="navbar navbar-expand navbar-dark">
             <div class="container">
@@ -53,7 +53,7 @@
 
         <div class="row g-4">
 
-            <!-- Kullanıcıların bana ulaşabileceği bilgiler. -->
+            <!-- İletişim bilgileri kartı, farklı ulaşım yollarını bir arada göstermek için kullanılmıştır. -->
             <div class="col-md-5">
                 <section class="card h-100">
                     <div class="card-body">
@@ -70,27 +70,6 @@
                             <a href="mailto:akpinarburak599@gmail.com">
                                 akpinarburak599@gmail.com
                             </a>
-                        </p>
-
-                        <p>
-                            <svg width="20" height="20" viewBox="0 0 24 24"
-                                 fill="none" stroke="currentColor"
-                                 stroke-width="2" aria-hidden="true">
-                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2
-                                19.79 19.79 0 0 1-8.63-3.07
-                                19.5 19.5 0 0 1-6-6
-                                19.79 19.79 0 0 1-3.07-8.67
-                                A2 2 0 0 1 4.11 2h3
-                                a2 2 0 0 1 2 1.72
-                                c.12.96.36 1.9.72 2.79
-                                a2 2 0 0 1-.45 2.11L8.11 9.89
-                                a16 16 0 0 0 6 6l1.27-1.27
-                                a2 2 0 0 1 2.11-.45
-                                c.89.36 1.83.6 2.79.72
-                                A2 2 0 0 1 22 16.92z"/>
-                            </svg>
-                            <strong>Telefon:</strong>
-                            <a href="tel:+905511341836">+90 551 134 18 36</a>
                         </p>
 
                         <p>
@@ -134,59 +113,64 @@
                 </section>
             </div>
 
-            <!-- İletişim formu. -->
+            <!-- Form alanları, ziyaretçilerin örnek bir iletişim formunu inceleyebilmesi için hazırlanmıştır. -->
             <div class="col-md-7">
                 <section class="card">
                     <div class="card-body">
                         <h2 class="card-title">İletişim Formu</h2>
 
                         <p>
-                            Formu doldurarak e-posta uygulaman üzerinden
-                            benimle iletişime geçebilirsin.
+                            Aşağıdaki form eğitim amacıyla hazırlanmış
+                            bir örnektir. Gönderim yapılmamaktadır.
                         </p>
 
-                        <form action="mailto:akpinarburak599@gmail.com"
-                              method="post" enctype="text/plain">
+                        <!-- Alert, formun demo olduğunu kullanıcıya açıkça bildirmek için kullanılmıştır. -->
+                        <div class="alert alert-info" role="note">
+                            Bu form herhangi bir sunucuya veri göndermez
+                            ve girilen bilgiler kaydedilmez.
+                        </div>
+
+                        <form>
 
                             <div class="mb-3">
                                 <label for="ad" class="form-label">Ad Soyad:</label>
-                                <input type="text" class="form-control" id="ad" name="Ad Soyad"
+                                <input type="text" class="form-control"
+                                       id="ad" name="ad"
                                        autocomplete="name" required>
                             </div>
 
                             <div class="mb-3">
                                 <label for="email" class="form-label">E-posta:</label>
-                                <input type="email" class="form-control" id="email" name="E-posta"
+                                <input type="email" class="form-control"
+                                       id="email" name="email"
                                        autocomplete="email" required>
                             </div>
 
                             <div class="mb-3">
                                 <label for="konu" class="form-label">Konu:</label>
-                                <input type="text" class="form-control" id="konu" name="Konu" required>
+                                <input type="text" class="form-control"
+                                       id="konu" name="konu" required>
                             </div>
 
                             <div class="mb-3">
                                 <label for="mesaj" class="form-label">Mesaj:</label>
-                                <textarea class="form-control" id="mesaj" name="Mesaj"
-                                          rows="5" required></textarea>
+                                <textarea class="form-control" id="mesaj"
+                                          name="mesaj" rows="5" required></textarea>
                             </div>
 
-                            <!-- Gizlilik notunun okunduğunu belirtmek için onay kutusu. -->
+                            <!-- KVKK onayı, ziyaretçinin gizlilik açıklamasına ulaşabilmesi için bağlantıyla birlikte verilmiştir. -->
                             <div class="form-check mb-3">
                                 <input type="checkbox" class="form-check-input"
-                                       id="kvkk" name="Gizlilik onayı" required>
+                                       id="kvkk" name="kvkk" required>
 
                                 <label class="form-check-label" for="kvkk">
-                                    Gizlilik notunu okudum ve anladım.
+                                    <a href="#gizlilik-notu">Gizlilik Notu</a>
+                                    bölümünü okudum ve anladım.
                                 </label>
                             </div>
 
-                            <p>
-                                <a href="#gizlilik-notu">Gizlilik Notu</a>
-                            </p>
-
-                            <button type="submit" class="btn btn-info">
-                                Gönder
+                            <button type="button" class="btn btn-info">
+                                Gönder (Demo)
                             </button>
 
                         </form>
@@ -196,30 +180,48 @@
 
         </div>
 
-        <!-- Formun veri işleme şeklini açıklayan gizlilik bölümü. -->
+        <!-- Gizlilik notu, ziyaretçilere hangi bilgilerin kullanıldığını ve saklanmadığını açıklamak için eklenmiştir. -->
         <section id="gizlilik-notu" class="card mt-4">
             <div class="card-body">
                 <h2 class="card-title">Gizlilik Notu</h2>
 
+                <h3>Paylaşılan Bilgiler</h3>
                 <p>
-                    Bu web sitesi eğitim amacıyla hazırlanmıştır.
-                    İletişim formu, e-posta uygulamasını açarak
-                    mesaj hazırlamak için kullanılır.
+                    Bu sayfada e-posta adresim, sosyal medya hesaplarım
+                    ve yaşadığım şehir paylaşılmaktadır.
                 </p>
 
+                <h3>Bilgilerin Kullanım Amacı</h3>
+                <p>
+                    Paylaşılan iletişim bilgileri yalnızca benimle
+                    iletişim kurulabilmesi amacıyla bulunmaktadır.
+                </p>
+
+                <h3>Form Bilgileri</h3>
+                <p>
+                    İletişim formu demo amaçlıdır. Girilen bilgiler
+                    herhangi bir sunucuya gönderilmez ve bu site
+                    tarafından saklanmaz.
+                </p>
+
+                <h3>Çerezler ve Üçüncü Taraf Hizmetler</h3>
                 <p>
                     Bu sitede çerez, reklam veya ziyaretçi takip sistemi
-                    kullanılmamaktadır.
+                    kullanılmamaktadır. Bootstrap dosyaları proje
+                    içerisinde yerel olarak bulunmaktadır.
                 </p>
 
+                <h3>Fotoğraf ve İçerikler</h3>
                 <p>
-                    Paylaşılan içerikler kişisel tanıtım ve eğitim
-                    amacı taşımaktadır.
+                    Sitedeki içerikler kişisel tanıtım ve eğitim
+                    amacıyla hazırlanmıştır. Başka kişilere ait
+                    fotoğraf veya kişisel bilgiler izinsiz kullanılmaz.
                 </p>
 
+                <h3>İletişim</h3>
                 <p>
-                    Sitede başka kişilere ait izinsiz fotoğraf
-                    veya kişisel bilgi kullanılmamaktadır.
+                    Gizlilik hakkında sorularınız için yukarıda
+                    belirtilen e-posta adresinden iletişime geçebilirsiniz.
                 </p>
             </div>
         </section>
