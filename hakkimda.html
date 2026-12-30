@@ -20,25 +20,28 @@
 <body>
 
     <!-- Klavye kullanıcılarının doğrudan ana içeriğe geçmesini sağlar. -->
-    <a href="#icerik">Ana içeriğe geç</a>
+    <a href="#icerik" class="visually-hidden-focusable">Ana içeriğe geç</a>
 
-    <!-- Sayfanın üst bölümünü ve site başlığını içerir. -->
+    <!-- Bootstrap Navbar ile sayfalar arasında gezinme menüsü. -->
     <header>
-        <h2>Burak Akpınar</h2>
+        <nav class="navbar navbar-expand navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">Burak Akpınar</a>
 
-        <!-- Ana sayfalar arasında gezinmeyi sağlayan menü. -->
-        <nav aria-label="Ana menü">
-            <a href="index.html">Ana Sayfa</a>
-            <a href="hakkimda.html" aria-current="page">Hakkımda</a>
-            <a href="blog.html">Blog</a>
-            <a href="iletisim.html">İletişim</a>
+                <div class="navbar-nav">
+                    <a class="nav-link" href="index.html">Ana Sayfa</a>
+                    <a class="nav-link active" href="hakkimda.html" aria-current="page">Hakkımda</a>
+                    <a class="nav-link" href="blog.html">Blog</a>
+                    <a class="nav-link" href="iletisim.html">İletişim</a>
+                </div>
+            </div>
         </nav>
     </header>
 
     <!-- Hakkımda sayfasının ana içeriği. -->
-    <main id="icerik">
+    <main id="icerik" class="container py-5">
 
-        <section>
+        <section class="mb-5">
             <h1>Hakkımda</h1>
 
             <p>
@@ -47,56 +50,69 @@
             </p>
         </section>
 
-        <!-- Eğitim bilgilerini açıklayan bölüm. -->
-        <section>
-            <h2>Eğitim</h2>
+        <!-- Bootstrap Grid ile kişisel bilgileri iki sütunda gösterir. -->
+        <div class="row g-4">
 
-            <p>
-                Üniversitede Bilgisayar Programcılığı bölümünde
-                eğitimime devam ediyorum.
-            </p>
+            <div class="col-md-6">
+                <!-- Eğitim bilgilerini açıklayan bölüm. -->
+                <section class="border border-secondary rounded p-4 h-100">
+                    <h2>Eğitim</h2>
 
-            <p>
-                Eğitimim sırasında web tasarımı, programlama
-                ve bilgisayar teknolojileri üzerine çalışıyorum.
-            </p>
-        </section>
+                    <p>
+                        Üniversitede Bilgisayar Programcılığı bölümünde
+                        eğitimime devam ediyorum.
+                    </p>
 
-        <!-- Kişisel ilgi alanlarını listeleyen bölüm. -->
-        <section>
-            <h2>İlgi Alanlarım</h2>
+                    <p>
+                        Eğitimim sırasında web tasarımı, programlama
+                        ve bilgisayar teknolojileri üzerine çalışıyorum.
+                    </p>
+                </section>
+            </div>
 
-            <ul>
-                <li>Yazılım ve programlama</li>
-                <li>Day trading</li>
-                <li>Maraton koşmak</li>
-                <li>Yabancı diller</li>
-                <li>Müzik</li>
-            </ul>
-        </section>
+            <div class="col-md-6">
+                <!-- Kişisel ilgi alanlarını listeleyen bölüm. -->
+                <section class="border border-secondary rounded p-4 h-100">
+                    <h2>İlgi Alanlarım</h2>
 
-        <!-- Geleceğe yönelik kişisel hedefleri açıklar. -->
-        <section>
-            <h2>Gelecek Hedeflerim</h2>
+                    <ul>
+                        <li>Yazılım ve programlama</li>
+                        <li>Day trading</li>
+                        <li>Maraton koşmak</li>
+                        <li>Yabancı diller</li>
+                        <li>Müzik</li>
+                    </ul>
+                </section>
+            </div>
 
-            <p>
-                Yazılım alanında kendimi geliştirmek,
-                yeni teknolojiler öğrenmek ve ileride
-                kendi projelerimi geliştirmek istiyorum.
-            </p>
-        </section>
+            <div class="col-md-6">
+                <!-- Geleceğe yönelik kişisel hedefleri açıklar. -->
+                <section class="border border-secondary rounded p-4 h-100">
+                    <h2>Gelecek Hedeflerim</h2>
 
-        <!-- Öğrenilen programlama dillerini ve teknolojileri listeler. -->
-        <section>
-            <h2>Öğrendiğim Teknolojiler</h2>
+                    <p>
+                        Yazılım alanında kendimi geliştirmek,
+                        yeni teknolojiler öğrenmek ve ileride
+                        kendi projelerimi geliştirmek istiyorum.
+                    </p>
+                </section>
+            </div>
 
-            <ul>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>Bootstrap</li>
-                <li>Python temelleri</li>
-            </ul>
-        </section>
+            <div class="col-md-6">
+                <!-- Öğrenilen programlama dillerini ve teknolojileri listeler. -->
+                <section class="border border-secondary rounded p-4 h-100">
+                    <h2>Öğrendiğim Teknolojiler</h2>
+
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>Bootstrap</li>
+                        <li>Python temelleri</li>
+                    </ul>
+                </section>
+            </div>
+
+        </div>
 
     </main>
 
