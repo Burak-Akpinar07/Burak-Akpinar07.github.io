@@ -1,0 +1,38 @@
+
+/* Sitenin genel renk ayarları */
+:root {
+    --ana-renk: #0b1220;
+    --kart-renk: #172338;
+    --vurgu-renk: #38bdf8;
+    --yazi-renk: #f1f5f9;
+    --ikincil-yazi: #aab7c8;
+}
+
+/* Sayfanın genel görünümü */
+body {
+    background-color: var(--ana-renk);
+    color: var(--yazi-renk);
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Başlıkların görünümü */
+h1, h2, h3 {
+    color: var(--yazi-renk);
+}
+
+/* Paragrafların görünümü */
+p {
+    color: var(--ikincil-yazi);
+    line-height: 1.7;
+}
+
+/* Bağlantıların görünümü */
+a {
+    color: var(--vurgu-renk);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
