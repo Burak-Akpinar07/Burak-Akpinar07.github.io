@@ -8,45 +8,63 @@ Bu proje, BLP105 Web Tasarımının Temelleri dersi dönem sonu projesi olarak h
 - **Ad Soyad:** Burak Akpınar
 - **Bölüm:** Bilgisayar Programcılığı
 - **Ders:** Web Tasarımının Temelleri
+- **GitHub:** Burak-Akpinar07
 
 ## Proje Hakkında
 
-Bu web sitesi kendimi tanıtmak, ilgi alanlarımı paylaşmak ve çeşitli konularda blog yazıları yayınlamak amacıyla hazırlanmıştır.
+Bu siteyi kendimi tanıtmak, ilgi alanlarımı paylaşmak ve bazı konularda yazılar yazmak için hazırladım. Sitede hakkımda, blog ve iletişim sayfaları bulunuyor.
 
 ## Kullanılan Teknolojiler
 
 - HTML5
-- CSS3 (tasarım aşamasında eklenecek)
-- Bootstrap 5 (tasarım aşamasında eklenecek)
+- CSS3
+- Bootstrap 5.3.9
 - GitHub Pages
+
+Bootstrap dosyalarını CDN yerine indirerek proje içerisinde kullandım. Tasarım için ayrıca kendi CSS dosyamı oluşturdum. Projede JavaScript kullanmadım.
 
 ## Site Sayfaları
 
 | Dosya | Açıklama |
 |---|---|
-| index.html | Ana sayfa |
-| hakkimda.html | Kişisel bilgilerim ve ilgi alanlarım |
-| blog.html | Blog yazılarının listesi |
-| iletisim.html | İletişim bilgileri ve demo formu |
-| blog/donem.html | Bu dönem öğrendiklerim |
-| blog/teknoloji.html | Teknoloji ve yapay zekâ |
-| blog/alanya.html | Alanya'da yaşamak |
+| `index.html` | Ana sayfa |
+| `hakkimda.html` | Kendim ve ilgi alanlarım |
+| `blog.html` | Blog yazılarım |
+| `iletisim.html` | İletişim bilgilerim |
+| `blog/donem.html` | Bu dönem neler öğrendim |
+| `blog/teknoloji.html` | Teknoloji ve yapay zekâ |
+| `blog/alanya.html` | Alanya'da yaşamak |
 
-## Görseller
+## Klasörler
 
-Blog yazılarında kullanılan görseller `assets/img/` klasöründe bulunmaktadır.
+- `css/` – Sitenin CSS dosyası
+- `assets/img/` – Sitede kullanılan görseller
+- `assets/vendor/bootstrap/` – Bootstrap dosyaları
+- `blog/` – Blog yazılarının HTML dosyaları
+
+## İletişim Formu
+
+İletişim sayfasındaki form `mailto:` yöntemiyle çalışıyor. Gönder butonuna basıldığında cihazdaki e-posta uygulamasının açılması gerekiyor. Form verileri herhangi bir sunucuda saklanmıyor.
 
 ## Yayın Adresi
 
-[https://burak-akpinar07.github.io](https://burak-akpinar07.github.io)
+[Web Sitem](https://burak-akpinar07.github.io)
+
+## GitHub Deposu
+
+[Proje Dosyaları](https://github.com/Burak-Akpinar07/Burak-Akpinar07.github.io)
 
 ## Proje Durumu
 
-- HTML sayfaları hazırlanmıştır.
-- Blog yazıları ve görseller eklenmiştir.
-- Erişilebilirlik ve SEO için temel düzenlemeler yapılmıştır.
-- CSS ve Bootstrap tasarım aşaması henüz tamamlanmamıştır.
+- Sayfalar hazırlandı.
+- Blog yazıları ve görseller eklendi.
+- CSS ile sitenin tasarımı yapıldı.
+- Bootstrap yerel olarak eklendi.
+- Mobil uyumluluk ve erişilebilirlik için düzenlemeler yapıldı.
+- Site GitHub Pages üzerinden yayınlandı.
 
 ## Lisans ve Kaynaklar
 
-Bu proje eğitim amacıyla hazırlanmıştır. Kullanılan görsellerin kaynak ve lisans bilgileri proje tamamlanırken eklenecektir.
+Bootstrap MIT lisansı ile kullanılmaktadır. Lisans dosyası proje içerisinde bulunmaktadır.
+
+
