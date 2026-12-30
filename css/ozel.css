@@ -14,25 +14,118 @@ body {
     color: var(--yazi-renk);
     font-family: Arial, sans-serif;
     margin: 0;
+    line-height: 1.6;
 }
 
 /* Başlıkların görünümü */
 h1, h2, h3 {
     color: var(--yazi-renk);
+    margin-bottom: 16px;
+}
+
+/* Ana başlık */
+h1 {
+    font-size: 2.2rem;
+    margin-top: 25px;
 }
 
 /* Paragrafların görünümü */
 p {
     color: var(--ikincil-yazi);
     line-height: 1.7;
+    margin-bottom: 16px;
 }
 
 /* Bağlantıların görünümü */
 a {
     color: var(--vurgu-renk);
     text-decoration: none;
+    transition: color 0.2s;
 }
 
 a:hover {
+    color: #7dd3fc;
     text-decoration: underline;
+}
+
+/* Sayfanın üst bölümü */
+header {
+    background-color: var(--kart-renk);
+    padding: 25px;
+    border-bottom: 2px solid var(--vurgu-renk);
+}
+
+/* Site başlığı */
+header h2 {
+    margin-top: 0;
+}
+
+/* Navigasyon bağlantıları */
+nav a {
+    display: inline-block;
+    margin-right: 20px;
+    padding: 8px 0;
+}
+
+/* Ana içerik alanı */
+main {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+/* Blog ve içerik görselleri */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Görsel açıklamaları */
+figcaption {
+    color: var(--ikincil-yazi);
+    font-size: 0.9rem;
+    margin-top: 8px;
+}
+
+/* İçerik bölümleri */
+section {
+    margin-top: 35px;
+}
+
+/* Alt bilgi alanı */
+footer {
+    background-color: var(--kart-renk);
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+/* Klavye ile gezinirken odak görünümü */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--vurgu-renk);
+    outline-offset: 4px;
+}
+
+/* Küçük ekranlar için düzenleme */
+@media (max-width: 600px) {
+    header {
+        padding: 18px;
+    }
+
+    nav a {
+        margin-right: 10px;
+    }
+
+    main {
+        margin-top: 20px;
+        padding: 0 15px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
 }
