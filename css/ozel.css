@@ -18,7 +18,7 @@ body {
 }
 
 /* Başlıkların görünümü */
-h1, h2, h3 {
+h1, h2, h3, h4, h5 {
     color: var(--yazi-renk);
     margin-bottom: 16px;
 }
@@ -26,7 +26,7 @@ h1, h2, h3 {
 /* Ana başlık */
 h1 {
     font-size: 2.2rem;
-    margin-top: 25px;
+    margin-top: 15px;
 }
 
 /* Paragrafların görünümü */
@@ -51,27 +51,45 @@ a:hover {
 /* Sayfanın üst bölümü */
 header {
     background-color: var(--kart-renk);
-    padding: 25px;
+    padding: 0;
     border-bottom: 2px solid var(--vurgu-renk);
 }
 
-/* Site başlığı */
-header h2 {
-    margin-top: 0;
+/* Navigasyon bağlantıları */
+.navbar-nav .nav-link {
+    color: var(--ikincil-yazi);
+    padding: 10px 12px;
 }
 
-/* Navigasyon bağlantıları */
-nav a {
-    display: inline-block;
-    margin-right: 20px;
-    padding: 8px 0;
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: var(--vurgu-renk);
 }
 
 /* Ana içerik alanı */
 main {
-    max-width: 1000px;
-    margin: 35px auto;
-    padding: 0 20px;
+    width: 100%;
+}
+
+/* Bootstrap kartlarının koyu tema görünümü */
+.card {
+    background-color: var(--kart-renk);
+    color: var(--yazi-renk);
+    border: 1px solid #263750;
+}
+
+/* Kart başlıkları */
+.card h1,
+.card h2,
+.card h3,
+.card-title {
+    color: var(--yazi-renk);
+}
+
+/* Kart içindeki açıklamalar */
+.card p,
+.card-text {
+    color: var(--ikincil-yazi);
 }
 
 /* Blog ve içerik görselleri */
@@ -90,7 +108,50 @@ figcaption {
 
 /* İçerik bölümleri */
 section {
-    margin-top: 35px;
+    margin-top: 25px;
+}
+
+/* Butonların görünümü */
+.btn-info {
+    background-color: var(--vurgu-renk);
+    border-color: var(--vurgu-renk);
+    color: #0b1220;
+}
+
+.btn-info:hover {
+    background-color: #7dd3fc;
+    border-color: #7dd3fc;
+    color: #0b1220;
+}
+
+.btn-outline-info {
+    color: var(--vurgu-renk);
+    border-color: var(--vurgu-renk);
+}
+
+.btn-outline-info:hover {
+    background-color: var(--vurgu-renk);
+    color: #0b1220;
+}
+
+/* Form alanlarının görünümü */
+.form-control {
+    background-color: #0b1220;
+    color: var(--yazi-renk);
+    border: 1px solid #52647c;
+}
+
+.form-control:focus {
+    background-color: #0b1220;
+    color: var(--yazi-renk);
+    border-color: var(--vurgu-renk);
+    box-shadow: 0 0 0 0.2rem rgba(56, 189, 248, 0.2);
+}
+
+/* Form etiketleri */
+.form-label,
+.form-check-label {
+    color: var(--yazi-renk);
 }
 
 /* Alt bilgi alanı */
@@ -99,6 +160,11 @@ footer {
     text-align: center;
     padding: 20px;
     margin-top: 50px;
+}
+
+/* Alt bilgi paragrafı */
+footer p {
+    margin-bottom: 0;
 }
 
 /* Klavye ile gezinirken odak görünümü */
@@ -113,19 +179,23 @@ textarea:focus-visible {
 /* Küçük ekranlar için düzenleme */
 @media (max-width: 600px) {
     header {
-        padding: 18px;
+        padding: 0;
     }
 
-    nav a {
-        margin-right: 10px;
+    .navbar-brand {
+        font-size: 1rem;
     }
 
-    main {
-        margin-top: 20px;
-        padding: 0 15px;
+    .navbar-nav .nav-link {
+        padding: 8px 6px;
+        font-size: 0.85rem;
     }
 
     h1 {
         font-size: 1.8rem;
+    }
+
+    .card-body {
+        padding: 18px !important;
     }
 }
