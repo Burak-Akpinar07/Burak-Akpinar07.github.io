@@ -176,6 +176,21 @@ textarea:focus-visible {
     outline-offset: 4px;
 }
 
+/* Blog kartlarını Flexbox ile hizalar. */
+.blog-kartlari {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* Kartların sütun içerisinde eşit yükseklikte görünmesini sağlar. */
+.blog-kartlari > div {
+    display: flex;
+}
+
+.blog-kartlari .card {
+    width: 100%;
+}
+
 /* Küçük ekranlar için düzenleme */
 @media (max-width: 600px) {
     header {
