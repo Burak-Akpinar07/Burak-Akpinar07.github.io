@@ -20,25 +20,28 @@
 <body>
 
     <!-- Klavye kullanıcılarının doğrudan ana içeriğe geçmesini sağlar. -->
-    <a href="#icerik">Ana içeriğe geç</a>
+    <a href="#icerik" class="visually-hidden-focusable">Ana içeriğe geç</a>
 
-    <!-- Sayfanın üst bölümünü ve site başlığını içerir. -->
+    <!-- Bootstrap Navbar ile sayfalar arasında gezinme menüsü. -->
     <header>
-        <h2>Burak Akpınar</h2>
+        <nav class="navbar navbar-expand navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">Burak Akpınar</a>
 
-        <!-- Ana sayfalar arasında gezinmeyi sağlayan menü. -->
-        <nav aria-label="Ana menü">
-            <a href="index.html">Ana Sayfa</a>
-            <a href="hakkimda.html">Hakkımda</a>
-            <a href="blog.html" aria-current="page">Blog</a>
-            <a href="iletisim.html">İletişim</a>
+                <div class="navbar-nav">
+                    <a class="nav-link" href="index.html">Ana Sayfa</a>
+                    <a class="nav-link" href="hakkimda.html">Hakkımda</a>
+                    <a class="nav-link active" href="blog.html" aria-current="page">Blog</a>
+                    <a class="nav-link" href="iletisim.html">İletişim</a>
+                </div>
+            </div>
         </nav>
     </header>
 
     <!-- Blog yazılarının listelendiği ana içerik. -->
-    <main id="icerik">
+    <main id="icerik" class="container py-5">
 
-        <section>
+        <section class="mb-5">
             <h1>Blog Yazılarım</h1>
 
             <p>
@@ -47,42 +50,63 @@
             </p>
         </section>
 
-        <!-- Her article ayrı bir blog yazısını tanıtır. -->
+        <!-- Bootstrap Grid ile blog yazılarını sütunlara yerleştirir. -->
         <section>
+            <div class="row g-4">
 
-            <article>
-                <h2>Bu Dönem Neler Öğrendim?</h2>
+                <!-- Her article ayrı bir blog yazısını tanıtır. -->
+                <div class="col-md-4">
+                    <article class="card h-100">
+                        <div class="card-body">
+                            <h2 class="card-title">Bu Dönem Neler Öğrendim?</h2>
 
-                <p>
-                    Bilgisayar Programcılığı bölümündeki ilk dönemimde
-                    öğrendiğim web tasarımı konuları.
-                </p>
+                            <p class="card-text">
+                                Bilgisayar Programcılığı bölümündeki ilk dönemimde
+                                öğrendiğim web tasarımı konuları.
+                            </p>
 
-                <a href="blog/donem.html">Bu Dönem Neler Öğrendim? yazısını oku</a>
-            </article>
+                            <a href="blog/donem.html" class="btn btn-outline-info">
+                                Yazıyı Oku
+                            </a>
+                        </div>
+                    </article>
+                </div>
 
-            <article>
-                <h2>Teknolojiye Olan İlgim</h2>
+                <div class="col-md-4">
+                    <article class="card h-100">
+                        <div class="card-body">
+                            <h2 class="card-title">Teknolojiye Olan İlgim</h2>
 
-                <p>
-                    Yazılım, yapay zekâ ve bilgisayar teknolojileri
-                    hakkındaki düşüncelerim.
-                </p>
+                            <p class="card-text">
+                                Yazılım, yapay zekâ ve bilgisayar teknolojileri
+                                hakkındaki düşüncelerim.
+                            </p>
 
-                <a href="blog/teknoloji.html">Teknolojiye Olan İlgim yazısını oku</a>
-            </article>
+                            <a href="blog/teknoloji.html" class="btn btn-outline-info">
+                                Yazıyı Oku
+                            </a>
+                        </div>
+                    </article>
+                </div>
 
-            <article>
-                <h2>Alanya'da Yaşamak</h2>
+                <div class="col-md-4">
+                    <article class="card h-100">
+                        <div class="card-body">
+                            <h2 class="card-title">Alanya'da Yaşamak</h2>
 
-                <p>
-                    Alanya'nın günlük hayatı, doğası ve
-                    benim için anlamı.
-                </p>
+                            <p class="card-text">
+                                Alanya'nın günlük hayatı, doğası ve
+                                benim için anlamı.
+                            </p>
 
-                <a href="blog/alanya.html">Alanya'da Yaşamak yazısını oku</a>
-            </article>
+                            <a href="blog/alanya.html" class="btn btn-outline-info">
+                                Yazıyı Oku
+                            </a>
+                        </div>
+                    </article>
+                </div>
 
+            </div>
         </section>
 
     </main>
