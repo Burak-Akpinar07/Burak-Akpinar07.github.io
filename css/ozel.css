@@ -99,6 +99,46 @@ img {
     border-radius: 10px;
 }
 
+/* Carousel görsellerini eşit alanda ve kırpmadan gösterir. */
+.carousel-foto {
+    width: 100%;
+    height: 420px;
+    object-fit: contain;
+    background-color: #070d18;
+    border-radius: 10px;
+}
+
+/* Carousel açıklamalarını fotoğrafın altına yerleştirir. */
+.carousel-caption {
+    position: static;
+    background-color: var(--kart-renk);
+    color: var(--yazi-renk);
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* Carousel başlık ve açıklama renkleri */
+.carousel-caption h3 {
+    color: var(--yazi-renk);
+    margin-bottom: 8px;
+}
+
+.carousel-caption p {
+    color: var(--ikincil-yazi);
+    margin-bottom: 12px;
+}
+
+/* Carousel gösterge noktaları */
+.carousel-indicators {
+    position: static;
+    margin: 0 0 12px;
+}
+
+.carousel-indicators button {
+    background-color: var(--vurgu-renk) !important;
+}
+
 /* Görsel açıklamaları */
 figcaption {
     color: var(--ikincil-yazi);
@@ -132,6 +172,25 @@ section {
 .btn-outline-info:hover {
     background-color: var(--vurgu-renk);
     color: #0b1220;
+}
+
+/* Hakkımda sayfasındaki modal penceresinin yazı renkleri */
+.modal-content {
+    background-color: #f8fafc;
+    color: #172338;
+}
+
+.modal-title,
+.modal-body h1,
+.modal-body h2,
+.modal-body h3,
+.modal-body h4,
+.modal-body h5 {
+    color: #172338;
+}
+
+.modal-body p {
+    color: #334155;
 }
 
 /* Form alanlarının görünümü */
@@ -212,5 +271,18 @@ textarea:focus-visible {
 
     .card-body {
         padding: 18px !important;
+    }
+
+    /* Telefon ekranlarında carousel görsel alanını küçültür. */
+    .carousel-foto {
+        height: 260px;
+    }
+
+    .carousel-caption {
+        padding: 15px;
+    }
+
+    .carousel-caption h3 {
+        font-size: 1.2rem;
     }
 }
