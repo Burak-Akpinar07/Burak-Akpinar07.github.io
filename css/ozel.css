@@ -599,3 +599,67 @@ main img:not(.carousel-foto) {
         letter-spacing: 2px;
     }
 }
+
+/* =========================================
+   ÖZEL SAYFA AÇILIŞ ANİMASYONU
+   ========================================= */
+
+/* Üst menünün yukarıdan yumuşakça görünmesi */
+header {
+    animation: ust-menu-acilis 0.8s ease both;
+}
+
+@keyframes ust-menu-acilis {
+    from {
+        opacity: 0;
+        transform: translateY(-15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Logonun hafifçe belirerek görünmesi */
+.logo-marka {
+    animation: logo-acilis 1s ease both;
+    animation-delay: 0.15s;
+}
+
+@keyframes logo-acilis {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Ana içeriğin aşağıdan yükselerek görünmesi */
+main {
+    animation: icerik-acilis 0.9s ease both;
+    animation-delay: 0.2s;
+}
+
+@keyframes icerik-acilis {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Hareket azaltma tercihi olan ziyaretçilere saygı */
+@media (prefers-reduced-motion: reduce) {
+    header,
+    .logo-marka,
+    main {
+        animation: none;
+    }
+}
