@@ -3,7 +3,7 @@
 let sesMotoru;
 
 /* Ses motorunu ilk kullanıcı etkileşiminde başlatır. */
-function sesMotorunuHazirla() {
+async function sesMotorunuHazirla() {
     if (!sesMotoru) {
         const AudioContext = window.AudioContext || window.webkitAudioContext;
 
@@ -12,14 +12,18 @@ function sesMotorunuHazirla() {
         }
     }
 
-    if (sesMotoru && sesMotoru.state === "suspended") {
-        sesMotoru.resume();
+    if (!sesMotoru) return false;
+
+    if (sesMotoru.state === "suspended") {
+        await sesMotoru.resume();
     }
+
+    return true;
 }
 
 /* Kısa elektronik ses oluşturur. */
 function arayuzSesi(baslangic, bitis, sure, dalga) {
-    if (!sesMotoru) return;
+    if (!sesMotoru || sesMotoru.state !== "running") return;
 
     const osilator = sesMotoru.createOscillator();
     const sesSeviyesi = sesMotoru.createGain();
@@ -35,7 +39,7 @@ function arayuzSesi(baslangic, bitis, sure, dalga) {
 
     sesSeviyesi.gain.setValueAtTime(0.0001, simdi);
     sesSeviyesi.gain.exponentialRampToValueAtTime(
-        0.12,
+        0.20,
         simdi + 0.01
     );
     sesSeviyesi.gain.exponentialRampToValueAtTime(
@@ -60,20 +64,38 @@ function temaSesi() {
 }
 
 /* Kullanıcı etkileşimlerine göre sesleri çalıştırır. */
-document.addEventListener("click", function (olay) {
+document.addEventListener("click", async function (olay) {
     const hedef = olay.target.closest(
         "#temaButonu, .navbar-nav .nav-link, .btn"
     );
 
     if (!hedef) return;
 
-    sesMotorunuHazirla();
+    /* Menü bağlantısında ses için kısa süre bekler. */
+    const menuBaglantisi = hedef.matches(".navbar-nav .nav-link");
+
+    if (menuBaglantisi) {
+        olay.preventDefault();
+    }
+
+    const hazir = await sesMotorunuHazirla();
+
+    if (!hazir) return;
 
     if (hedef.id === "temaButonu") {
         temaSesi();
-    } else if (hedef.matches(".navbar-nav .nav-link")) {
+    } else if (menuBaglantisi) {
         arayuzSesi(620, 440, 0.09, "sine");
     } else {
-        arayuzSesi(190, 110, 0.055, "triangle");
+        arayuzSesi(190, 110, 0.08, "triangle");
+    }
+
+    /* Menü bağlantısını ses başladıktan sonra açar. */
+    if (menuBaglantisi) {
+        const gidilecekAdres = hedef.href;
+
+        setTimeout(function () {
+            window.location.href = gidilecekAdres;
+        }, 150);
     }
 });
