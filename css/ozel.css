@@ -519,3 +519,76 @@ main img:not(.carousel-foto) {
         scroll-behavior: auto !important;
     }
 }
+
+/* =========================================
+   KİŞİSEL TİPOGRAFİK LOGO
+   ========================================= */
+
+/* Logo alanının genel düzeni */
+.logo-marka {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-right: 25px;
+    transition: transform 0.3s ease;
+    text-decoration: none;
+}
+
+/* Logo üzerine gelindiğinde hafif hareket */
+.logo-marka:hover {
+    transform: translateY(-2px);
+    text-decoration: none;
+}
+
+/* İsim satırı */
+.logo-isim {
+    display: flex;
+    gap: 6px;
+    font-size: 1.15rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    line-height: 1.2;
+}
+
+/* BURAK yazısı */
+.logo-burak {
+    color: var(--yazi-renk);
+}
+
+/* AKPINAR yazısı */
+.logo-akpinar {
+    color: var(--vurgu-renk);
+    transition: text-shadow 0.3s ease;
+}
+
+/* Alt açıklama */
+.logo-alt {
+    margin-top: 4px;
+    font-size: 0.55rem;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: var(--ikincil-yazi);
+}
+
+/* Logo üzerine gelindiğinde cyan parlama */
+.logo-marka:hover .logo-akpinar {
+    text-shadow: 0 0 12px var(--vurgu-renk);
+}
+
+/* Küçük ekranlarda logo boyutunu ayarlar */
+@media (max-width: 600px) {
+    .logo-marka {
+        margin-right: 8px;
+    }
+
+    .logo-isim {
+        font-size: 0.85rem;
+        letter-spacing: 1px;
+        gap: 3px;
+    }
+
+    .logo-alt {
+        font-size: 0.45rem;
+        letter-spacing: 2px;
+    }
+}
