@@ -95,6 +95,12 @@
                         yeni teknolojiler öğrenmek ve ileride
                         kendi projelerimi geliştirmek istiyorum.
                     </p>
+
+                    <!-- Modal penceresini açan Bootstrap butonu. -->
+                    <button type="button" class="btn btn-info mt-2"
+                        data-bs-toggle="modal" data-bs-target="#hedefModal">
+                        Hedeflerim Hakkında
+                    </button>
                 </section>
             </div>
 
@@ -112,6 +118,49 @@
                 </section>
             </div>
 
+        </div>
+
+        <!-- Bootstrap Modal: Ziyaretçiye ek bilgi göstermek için kullanılır. -->
+        <div class="modal fade" id="hedefModal" tabindex="-1"
+            aria-labelledby="hedefModalBaslik" aria-hidden="true">
+
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+
+                    <div class="modal-header">
+                        <h2 class="modal-title fs-5" id="hedefModalBaslik">
+                            Gelecek Hedeflerim
+                        </h2>
+
+                        <button type="button" class="btn-close"
+                            data-bs-dismiss="modal" aria-label="Kapat">
+                        </button>
+                    </div>
+
+                    <div class="modal-body">
+                        <p>
+                            Gelecekte yazılım geliştirme alanında
+                            kendimi ilerletmek, farklı teknolojiler
+                            öğrenmek ve kendi projelerimi hayata
+                            geçirmek istiyorum.
+                        </p>
+
+                        <p>
+                            Bunun için eğitimime devam ederken
+                            öğrendiğim konuları uygulamalı projelerle
+                            pekiştirmeyi hedefliyorum.
+                        </p>
+                    </div>
+
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-info"
+                            data-bs-dismiss="modal">
+                            Kapat
+                        </button>
+                    </div>
+
+                </div>
+            </div>
         </div>
 
     </main>
