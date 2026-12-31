@@ -8,6 +8,15 @@
     --ikincil-yazi: #aab7c8;
 }
 
+/* Açık tema renk ayarları */
+:root[data-tema="acik"] {
+    --ana-renk: #f1f5f9;
+    --kart-renk: #ffffff;
+    --vurgu-renk: #0284c7;
+    --yazi-renk: #172338;
+    --ikincil-yazi: #475569;
+}
+
 /* Sayfanın genel görünümü */
 body {
     background-color: var(--ana-renk);
@@ -15,6 +24,7 @@ body {
     font-family: Arial, sans-serif;
     margin: 0;
     line-height: 1.6;
+    transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 /* Başlıkların görünümü */
@@ -53,6 +63,7 @@ header {
     background-color: var(--kart-renk);
     padding: 0;
     border-bottom: 2px solid var(--vurgu-renk);
+    transition: background-color 0.3s ease;
 }
 
 /* Navigasyon bağlantıları */
@@ -76,6 +87,8 @@ main {
     background-color: var(--kart-renk);
     color: var(--yazi-renk);
     border: 1px solid #263750;
+    transition: transform 0.3s ease, box-shadow 0.3s ease,
+        background-color 0.3s ease;
 }
 
 /* Kart başlıkları */
@@ -219,6 +232,7 @@ footer {
     text-align: center;
     padding: 20px;
     margin-top: 50px;
+    transition: background-color 0.3s ease;
 }
 
 /* Alt bilgi paragrafı */
@@ -305,10 +319,6 @@ main {
 }
 
 /* Blog kartlarına hover efekti */
-.card {
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
 .card:hover {
     transform: translateY(-6px);
     box-shadow: 0 10px 25px rgba(56, 189, 248, 0.16);
@@ -332,6 +342,44 @@ main img:not(.carousel-foto):hover {
 .btn:hover {
     transform: translateY(-2px);
     box-shadow: 0 5px 15px rgba(56, 189, 248, 0.18);
+}
+
+/* Açık temada navigasyon bağlantıları */
+:root[data-tema="acik"] .navbar-nav .nav-link {
+    color: #475569;
+}
+
+/* Açık temada kart kenarlıkları */
+:root[data-tema="acik"] .card {
+    border-color: #dbe3ed;
+}
+
+/* Açık temada carousel arka planı */
+:root[data-tema="acik"] .carousel-foto {
+    background-color: #e2e8f0;
+}
+
+/* Açık temada form alanları */
+:root[data-tema="acik"] .form-control {
+    background-color: #ffffff;
+    color: #172338;
+    border-color: #94a3b8;
+}
+
+:root[data-tema="acik"] .form-control:focus {
+    background-color: #ffffff;
+    color: #172338;
+}
+
+/* Açık temada form etiketleri */
+:root[data-tema="acik"] .form-label,
+:root[data-tema="acik"] .form-check-label {
+    color: #172338;
+}
+
+/* Açık temada modal görünümü */
+:root[data-tema="acik"] .modal-content {
+    background-color: #ffffff;
 }
 
 /* Hareket azaltma tercihi olan ziyaretçilere saygı */
