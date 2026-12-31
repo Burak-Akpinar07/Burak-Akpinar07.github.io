@@ -18,6 +18,10 @@
 }
 
 /* Sayfanın genel görünümü */
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     background-color: var(--ana-renk);
     color: var(--yazi-renk);
@@ -25,6 +29,7 @@ body {
     margin: 0;
     line-height: 1.6;
     transition: background-color 0.3s ease, color 0.3s ease;
+    overflow-x: hidden;
 }
 
 /* Başlıkların görünümü */
@@ -50,7 +55,7 @@ p {
 a {
     color: var(--vurgu-renk);
     text-decoration: none;
-    transition: color 0.2s;
+    transition: color 0.2s ease;
 }
 
 a:hover {
@@ -70,6 +75,20 @@ header {
 .navbar-nav .nav-link {
     color: var(--ikincil-yazi);
     padding: 10px 12px;
+    position: relative;
+    transition: color 0.25s ease;
+}
+
+/* Navigasyon bağlantılarının alt çizgi efekti */
+.navbar-nav .nav-link::after {
+    content: "";
+    position: absolute;
+    bottom: 4px;
+    left: 12px;
+    width: 0;
+    height: 2px;
+    background-color: var(--vurgu-renk);
+    transition: width 0.25s ease;
 }
 
 .navbar-nav .nav-link:hover,
@@ -77,12 +96,17 @@ header {
     color: var(--vurgu-renk);
 }
 
+.navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link.active::after {
+    width: calc(100% - 24px);
+}
+
 /* Ana içerik alanı */
 main {
     width: 100%;
 }
 
-/* Bootstrap kartlarının koyu tema görünümü */
+/* Bootstrap kartlarının görünümü */
 .card {
     background-color: var(--kart-renk);
     color: var(--yazi-renk);
@@ -187,6 +211,16 @@ section {
     color: #0b1220;
 }
 
+/* Butonların yumuşak geçişi */
+.btn {
+    transition: transform 0.25s ease, box-shadow 0.25s ease,
+        background-color 0.25s ease;
+}
+
+.btn:active {
+    transform: scale(0.96);
+}
+
 /* Hakkımda sayfasındaki modal penceresinin yazı renkleri */
 .modal-content {
     background-color: #f8fafc;
@@ -211,6 +245,7 @@ section {
     background-color: #0b1220;
     color: var(--yazi-renk);
     border: 1px solid #52647c;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .form-control:focus {
@@ -303,7 +338,7 @@ textarea:focus-visible {
 
 /* Sayfa açılışında yumuşak görünme efekti */
 main {
-    animation: sayfa-acilis 0.8s ease;
+    animation: sayfa-acilis 0.8s ease both;
 }
 
 @keyframes sayfa-acilis {
@@ -318,30 +353,58 @@ main {
     }
 }
 
-/* Blog kartlarına hover efekti */
-.card:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 10px 25px rgba(56, 189, 248, 0.16);
+/* Blog kartlarının sırayla görünmesini sağlar. */
+.blog-kartlari > div {
+    animation: kart-giris 0.65s ease both;
+}
+
+.blog-kartlari > div:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.blog-kartlari > div:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.blog-kartlari > div:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+@keyframes kart-giris {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Kartlara fareyle gelindiğinde hafif yükselme efekti */
+@media (hover: hover) {
+    .card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 10px 25px rgba(56, 189, 248, 0.16);
+    }
+
+    /* Kişisel fotoğrafın geçiş efekti */
+    main img:not(.carousel-foto):hover {
+        transform: scale(1.025);
+        box-shadow: 0 12px 30px rgba(56, 189, 248, 0.2);
+    }
+
+    /* Butonların üzerine gelindiğinde hafif yükselmesi */
+    .btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(56, 189, 248, 0.18);
+    }
 }
 
 /* Kişisel fotoğrafın geçiş efekti */
 main img:not(.carousel-foto) {
     transition: transform 0.4s ease, box-shadow 0.4s ease;
-}
-
-main img:not(.carousel-foto):hover {
-    transform: scale(1.025);
-    box-shadow: 0 12px 30px rgba(56, 189, 248, 0.2);
-}
-
-/* Butonların yumuşak geçişi */
-.btn {
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-
-.btn:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 5px 15px rgba(56, 189, 248, 0.18);
 }
 
 /* Açık temada navigasyon bağlantıları */
@@ -384,6 +447,10 @@ main img:not(.carousel-foto):hover {
 
 /* Hareket azaltma tercihi olan ziyaretçilere saygı */
 @media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
     *,
     *::before,
     *::after {
