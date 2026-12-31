@@ -121,7 +121,7 @@
 
                         <p>
                             Aşağıdaki form eğitim amacıyla hazırlanmış
-                            bir örnektir. Gönderim yapılmamaktadır.
+                            bir örnektir. Gerçek gönderim yapılmamaktadır.
                         </p>
 
                         <!-- Alert, formun demo olduğunu kullanıcıya açıkça bildirmek için kullanılmıştır. -->
@@ -130,38 +130,51 @@
                             ve girilen bilgiler kaydedilmez.
                         </div>
 
-                        <form>
+                        <form action="#" method="get">
 
                             <div class="mb-3">
                                 <label for="ad" class="form-label">Ad Soyad:</label>
                                 <input type="text" class="form-control"
                                        id="ad" name="ad"
-                                       autocomplete="name" required>
+                                       autocomplete="name"
+                                       minlength="3" maxlength="60"
+                                       placeholder="Adınız ve soyadınız"
+                                       required>
                             </div>
 
                             <div class="mb-3">
                                 <label for="email" class="form-label">E-posta:</label>
                                 <input type="email" class="form-control"
                                        id="email" name="email"
-                                       autocomplete="email" required>
+                                       autocomplete="email"
+                                       maxlength="254"
+                                       placeholder="ornek@gmail.com"
+                                       required>
                             </div>
 
                             <div class="mb-3">
                                 <label for="konu" class="form-label">Konu:</label>
                                 <input type="text" class="form-control"
-                                       id="konu" name="konu" required>
+                                       id="konu" name="konu"
+                                       minlength="3" maxlength="100"
+                                       placeholder="Mesajınızın konusu"
+                                       required>
                             </div>
 
                             <div class="mb-3">
                                 <label for="mesaj" class="form-label">Mesaj:</label>
                                 <textarea class="form-control" id="mesaj"
-                                          name="mesaj" rows="5" required></textarea>
+                                          name="mesaj" rows="5"
+                                          minlength="10" maxlength="1000"
+                                          placeholder="Mesajınızı buraya yazın..."
+                                          required></textarea>
                             </div>
 
                             <!-- KVKK onayı, ziyaretçinin gizlilik açıklamasına ulaşabilmesi için bağlantıyla birlikte verilmiştir. -->
                             <div class="form-check mb-3">
                                 <input type="checkbox" class="form-check-input"
-                                       id="kvkk" name="kvkk" required>
+                                       id="kvkk" name="kvkk"
+                                       value="onaylandi" required>
 
                                 <label class="form-check-label" for="kvkk">
                                     <a href="#gizlilik-notu">Gizlilik Notu</a>
@@ -169,7 +182,7 @@
                                 </label>
                             </div>
 
-                            <button type="button" class="btn btn-info">
+                            <button type="submit" class="btn btn-info">
                                 Gönder (Demo)
                             </button>
 
