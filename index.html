@@ -41,30 +41,45 @@
     <!-- Ana sayfa içeriğinin bulunduğu bölüm. -->
     <main id="icerik" class="container">
 
-        <!-- Ana tanıtım alanı. -->
+        <!-- Ana tanıtım alanı ve kişisel fotoğraf. -->
         <section class="py-5">
-            <h1>Merhaba, ben Burak!</h1>
+            <div class="row align-items-center g-4">
 
-            <p>
-                Bilgisayar Programcılığı öğrencisiyim.
-                Teknoloji ve yazılımla ilgileniyorum.
-            </p>
+                <div class="col-md-7">
+                    <h1>Merhaba, ben Burak!</h1>
 
-            <p>
-                Bu web sitesinde kendimi, ilgi alanlarımı
-                ve öğrendiklerimi paylaşacağım.
-            </p>
+                    <p>
+                        Bilgisayar Programcılığı öğrencisiyim.
+                        Teknoloji ve yazılımla ilgileniyorum.
+                    </p>
 
-            <!-- Bootstrap buton sınıfları kullanıldı. -->
-            <a href="hakkimda.html" class="btn btn-info me-2">Hakkımda</a>
-            <a href="blog.html" class="btn btn-outline-info">Blog Yazılarım</a>
+                    <p>
+                        Bu web sitesinde kendimi, ilgi alanlarımı
+                        ve öğrendiklerimi paylaşacağım.
+                    </p>
+
+                    <!-- Bootstrap buton sınıfları kullanıldı. -->
+                    <a href="hakkimda.html" class="btn btn-info me-2">Hakkımda</a>
+                    <a href="blog.html" class="btn btn-outline-info">Blog Yazılarım</a>
+                </div>
+
+                <div class="col-md-5">
+                    <img src="assets/img/IMG_0069.jpg"
+                         class="img-fluid rounded-4 shadow"
+                         alt="Burak Akpınar'ın kişisel fotoğrafı">
+                </div>
+
+            </div>
         </section>
 
         <!-- Bootstrap Carousel ile blog yazılarının görsellerini kaydırılabilir şekilde gösterir. -->
         <section class="py-4" aria-labelledby="carousel-baslik">
             <h2 id="carousel-baslik" class="mb-4">Blog Yazılarımdan Görseller</h2>
 
-            <div id="blogCarousel" class="carousel slide" data-bs-interval="false">
+            <div id="blogCarousel" class="carousel slide"
+                 data-bs-interval="false"
+                 aria-roledescription="carousel"
+                 aria-label="Blog yazıları görsel galerisi">
 
                 <!-- Ziyaretçinin doğrudan istediği görsele geçmesini sağlar. -->
                 <div class="carousel-indicators">
