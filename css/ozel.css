@@ -1,4 +1,13 @@
 
+/* Yerel Inter yazı tipi */
+@font-face {
+    font-family: "Inter";
+    src: url("../assets/fonts/InterVariable.ttf") format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
 /* Sitenin genel renk ayarları */
 :root {
     --ana-renk: #0b1220;
@@ -25,7 +34,7 @@ html {
 body {
     background-color: var(--ana-renk);
     color: var(--yazi-renk);
-    font-family: Arial, sans-serif;
+    font-family: "Inter", sans-serif;
     margin: 0;
     line-height: 1.6;
     transition: background-color 0.3s ease, color 0.3s ease;
